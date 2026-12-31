@@ -8,11 +8,13 @@ We are building open-source security for anything built in code, starting with s
 
 ## What is open
 
-[attack-tests](https://github.com/openmarknet/attack-tests) is public. It holds six small contracts with a planted mistake, a working attack and a repair, and runs with one command. We use the same contracts to test our own engine.
+[openmark-engine](https://github.com/openmarknet/openmark-engine) is the engine itself, with every check, the scoring and the report format. It reads a smart contract, attacks it in a closed sandbox and writes a signed report.
 
-The rest follows with the launch:
+[attack-tests](https://github.com/openmarknet/attack-tests) holds six small contracts with a planted mistake, a working attack and a repair, and runs with one command. We use the same contracts to test our own engine.
 
-| Will be open source | Stays private |
+[case-reports](https://github.com/openmarknet/case-reports) collects the facts behind our public reports on real incidents.
+
+| Open source | Stays private |
 |---|---|
 | The engine and its checks | The AI instructions |
 | The scoring and the report format | Customers' private code |
